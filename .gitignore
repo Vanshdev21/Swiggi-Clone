@@ -1,1 +1,6 @@
-node_modules.parcel-cache/
+node_modules/
+.parcel-cache/
+dist/
+.cache/
+.env
+.DS_Store.parcel-cache/
